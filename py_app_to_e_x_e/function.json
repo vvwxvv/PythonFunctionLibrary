@@ -1,0 +1,29 @@
+{
+  "name": "py_app_to_e_x_e",
+  "title": "Py App To EXE",
+  "description": "Package a Python app into a Windows EXE and create a desktop shortcut.",
+  "keywords": [
+    "and",
+    "app",
+    "create",
+    "desktop",
+    "exe",
+    "into",
+    "package",
+    "python",
+    "shortcut",
+    "windows"
+  ],
+  "source_app": "PyAppToEXEApp",
+  "source_path": "E:/APP_PRODUCT_CENTER/PYTHON_APPs\\PyAppToEXEApp\\src\\assets\\PyAppToEXEApp.py",
+  "entry": "run",
+  "signature": "def run(\n    app_dir,\n    output_dir,\n    app_name=None,\n    icon_path=None,\n    create_shortcut=True,\n    clean_build=True,\n    timeout_sec=1800,\n    progress_callback=None,\n) -> str:\n    \"\"\"Package a Python app into a Windows EXE and deploy it.\n\n    Delegates to the shared build_exe module so the factory's build logic and\n    this app's build logic are identical (single source of truth).\n    \"\"\"\n    from src.utils import build_exe\n    from pathlib import Path\n\n    def _report(pct, msg=\"\")",
+  "dependencies": [
+    "PySide6-Essentials>=6.6",
+    "pyinstaller==6.14.2",
+    "pyinstaller-hooks-contrib==2025.5"
+  ],
+  "content_hash": "612046c642c6b2c84bab0598ac21649906099dc6b189434c89923feb141c04ee",
+  "support_files": [],
+  "created_at": "2026-12-07T15:20:08.679972+00:00"
+}

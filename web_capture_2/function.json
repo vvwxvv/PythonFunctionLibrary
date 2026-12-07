@@ -1,0 +1,25 @@
+{
+  "name": "web_capture_2",
+  "title": "WebCaptureApp",
+  "description": "Web Capture backend – Selenium + Chrome.",
+  "keywords": [
+    "backend",
+    "capture",
+    "chrome",
+    "selenium",
+    "web",
+    "webcaptureapp"
+  ],
+  "source_app": "WebCaptureApp",
+  "source_path": "E:/NewApps\\WebCaptureApp\\src\\assets\\web_capture.py",
+  "entry": "",
+  "signature": "",
+  "dependencies": [
+    "pyinstaller==6.14.2",
+    "pyinstaller-hooks-contrib==2025.5",
+    "PyQt5==5.15.11"
+  ],
+  "content_hash": "fabe029bd2c1d2ba7be7cfba58c756ba767f0b08f4d2bca1a4b1cec0d8d90523",
+  "support_files": [],
+  "created_at": "2026-12-07T15:20:09.097643+00:00"
+}

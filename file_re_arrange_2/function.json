@@ -1,0 +1,31 @@
+{
+  "name": "file_re_arrange_2",
+  "title": "FileReArrangeApp",
+  "description": "fc_engines.py ------------- The two processing engines:",
+  "keywords": [
+    "engines",
+    "filerearrangeapp",
+    "processing",
+    "the",
+    "two"
+  ],
+  "source_app": "FileReArrangeApp",
+  "source_path": "E:/NewApps\\FileReArrangeApp\\src\\assets\\file_collector_engines.py",
+  "entry": "run",
+  "signature": "def run(self) -> CollectionReport:\n        report = CollectionReport(config=self.cfg)\n        self._validate()\n        self._prepare_dest()\n\n        matched = self._scan()\n        self.log.info(\"Found %d matching file(s) under %s\", len(matched), self.cfg.source_dir)\n\n        for src in matched:\n            report.results.append(self._process(src))\n\n        report.finished = _now()\n        self.log.info(report.summary())\n        return report\n\n    # ── private ─────────────────────────────────────────────────────────── #\n\n    def _validate(self) -> None:\n        _assert_source(self.cfg.source_dir)\n\n    def _prepare_dest(self) -> None:\n        if self.cfg.dry_run:\n            self.log.info(\"[DRY RUN] Would create: %s\", self.cfg.dest_dir)\n            return\n        self.cfg.dest_dir.mkdir(parents=True, exist_ok=True)\n\n    def _scan(self) -> List[Path]:\n        exts = {f\".{e}\" for e in self.cfg.formats}\n        glob = \"**/*\" if self.cfg.recursive else \"*\"\n        return sorted(\n            p for p in self.cfg.source_dir.glob(glob)\n            if p.is_file() and p.suffix.lower() in exts\n        )\n\n    def _process(self, src: Path) -> FileResult:\n        size = src.stat().st_size\n\n        if self.cfg.dry_run:\n            self.log.info(\"[DRY RUN] Would copy: %s\", src.name)\n            return FileResult(source=src, destination=None,\n                              category=\"manual\", status=\"dry_run\",\n                              size_bytes=size)\n\n        dest = resolve_dest(src, self.cfg.dest_dir, self.cfg.on_conflict)\n\n        if dest is None:\n            self.log.info(\"Skipped (exists)",
+  "dependencies": [
+    "pyinstaller==6.14.2",
+    "pyinstaller-hooks-contrib==2025.5",
+    "PyQt5==5.15.11"
+  ],
+  "content_hash": "da8baf06f658684e8a364cdb4806d80e7bb45f0496c7fb4d9dd959aa52e52b97",
+  "support_files": [
+    "classify_file_types.py",
+    "create_csv_log.py",
+    "file_connector.py",
+    "fs_utils.py",
+    "get_logger.py",
+    "taxonomy.py"
+  ],
+  "created_at": "2026-12-07T15:20:08.824533+00:00"
+}

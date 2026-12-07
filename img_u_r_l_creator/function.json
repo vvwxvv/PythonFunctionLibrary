@@ -1,0 +1,31 @@
+{
+  "name": "img_u_r_l_creator",
+  "title": "ImgURLCreatorApp",
+  "description": "Custom exception for CsvCleaner.",
+  "keywords": [
+    "csvcleaner",
+    "custom",
+    "exception",
+    "for",
+    "imgurlcreatorapp"
+  ],
+  "source_app": "ImgURLCreatorApp",
+  "source_path": "E:/NewApps\\ImgURLCreatorApp\\ImgURLCreatorApp\\src\\assets\\check_csv.py",
+  "entry": "main",
+  "signature": "def main()",
+  "dependencies": [
+    "PyQt5==5.15.9",
+    "python-dotenv==1.0.0",
+    "Pillow==10.0.0",
+    "pandas==2.3.0",
+    "numpy==2.3.1",
+    "openpyxl==3.1.5",
+    "pyinstaller==6.3.0"
+  ],
+  "content_hash": "f6bb37351bc75ecdd70b68eeeb7450162bbd412b00ae2c73f72474b46489e473",
+  "support_files": [
+    "count_files_in_directory.py",
+    "export_image_names_to_csv.py"
+  ],
+  "created_at": "2026-12-07T15:20:08.874106+00:00"
+}

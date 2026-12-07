@@ -1,0 +1,26 @@
+{
+  "name": "c_s_v_reorder",
+  "title": "CSVReorder",
+  "description": "main.py — CSV Reorder shell.",
+  "keywords": [
+    "csv",
+    "csvreorder",
+    "main",
+    "reorder",
+    "shell"
+  ],
+  "source_app": "CSVReorder",
+  "source_path": "F:/APP_FACTORY_OUTPUT/samples\\CSVReorder\\src\\assets\\CSVReorder_task.py",
+  "entry": "",
+  "signature": "",
+  "dependencies": [
+    "pyinstaller==6.14.2",
+    "pyinstaller-hooks-contrib==2025.5",
+    "PyQt5==5.15.11"
+  ],
+  "content_hash": "085547d1a1e1af78487bc2f3850fe5a77c3aeb46a757e3c461f57814a862439a",
+  "support_files": [
+    "csv_reorder.py"
+  ],
+  "created_at": "2026-12-07T15:20:09.216438+00:00"
+}

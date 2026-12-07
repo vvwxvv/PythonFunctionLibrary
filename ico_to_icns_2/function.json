@@ -1,0 +1,26 @@
+{
+  "name": "ico_to_icns_2",
+  "title": "IcoToIcnsApp",
+  "description": "ico_converter.py — Convert .ico files to .icns recursively.",
+  "keywords": [
+    "convert",
+    "converter",
+    "files",
+    "icns",
+    "ico",
+    "icotoicnsapp",
+    "recursively"
+  ],
+  "source_app": "IcoToIcnsApp",
+  "source_path": "E:/NewApps\\IcoToIcnsApp\\src\\assets\\ico_converter.py",
+  "entry": "",
+  "signature": "",
+  "dependencies": [
+    "pyinstaller==6.14.2",
+    "pyinstaller-hooks-contrib==2025.5",
+    "PyQt5==5.15.11"
+  ],
+  "content_hash": "c31040ce0fdbae2f9b6862cc9e38ddd2a5706b1038dc61fc2d2098b67443a372",
+  "support_files": [],
+  "created_at": "2026-12-07T15:20:08.848957+00:00"
+}

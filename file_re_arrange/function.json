@@ -1,0 +1,29 @@
+{
+  "name": "file_re_arrange",
+  "title": "File Re Arrange",
+  "description": "FileReArrangeApp helps you batch-organize files in a folder by rules.",
+  "keywords": [
+    "arrange",
+    "batch",
+    "file",
+    "filerearrangeapp",
+    "files",
+    "folder",
+    "helps",
+    "organize",
+    "rules",
+    "you"
+  ],
+  "source_app": "FileReArrangeApp",
+  "source_path": "E:/APP_PRODUCT_CENTER/PYTHON_APPs\\FileReArrangeApp\\src\\assets\\FileReArrangeApp.py",
+  "entry": "run",
+  "signature": "def run(\n    source_dir: Union[str, Path],\n    dest_dir: Union[str, Path],\n    formats: List[str],\n    recursive: bool = True,\n    on_conflict: ConflictStrategy = \"rename\",\n    dry_run: bool = False,\n    progress_callback: ProgressCallback = None,\n) -> CollectionReport:\n    \"\"\"Collect files of the given formats from a source folder into a destination.\n\n    Walks ``source_dir`` (optionally recursively), selects files whose extension\n    matches ``formats``, and copies them into ``dest_dir``. Conflict handling is\n    controlled by ``on_conflict``. When ``dry_run`` is True, no files are copied\n    but the report records what *would* happen.\n\n    Args:\n        source_dir: Directory to scan for matching files.\n        dest_dir: Directory into which matching files are copied.\n        formats: Non-empty list of extensions (with or without leading dot).\n        recursive: If True, descend into subdirectories.\n        on_conflict: One of ``\"skip\"``, ``\"overwrite\"``, ``\"rename\"``.\n        dry_run: If True, simulate without copying.\n        progress_callback: Optional callable receiving 0..100 progress.\n\n    Returns:\n        A ``CollectionReport`` describing every file considered.\n\n    Raises:\n        ValueError: If inputs are invalid (bad paths, empty formats, bad strategy).\n        RuntimeError: If the destination cannot be created or a copy fails.\n    \"\"\"\n    # --- validate inputs ---------------------------------------------------\n    if not isinstance(formats, (list, tuple)) or not formats:\n        raise ValueError(\"'formats' must be a non-empty list of extensions.\")\n    if on_conflict not in (\"skip\", \"overwrite\", \"rename\")",
+  "dependencies": [
+    "PySide6-Essentials>=6.6",
+    "pyinstaller==6.14.2",
+    "pyinstaller-hooks-contrib==2025.5"
+  ],
+  "content_hash": "18226e5d031073208327848be6fd0a3e9f0166bf9d36b6ed8c047bb59de1299c",
+  "support_files": [],
+  "created_at": "2026-12-07T15:20:08.655591+00:00"
+}

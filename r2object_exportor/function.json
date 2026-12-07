@@ -1,0 +1,26 @@
+{
+  "name": "r2object_exportor",
+  "title": "R2ObjectExportorApp",
+  "description": "r2_object_exporter.py — core R2 listing/export logic.",
+  "keywords": [
+    "core",
+    "export",
+    "exporter",
+    "listing",
+    "logic",
+    "object",
+    "r2objectexportorapp"
+  ],
+  "source_app": "R2ObjectExportorApp",
+  "source_path": "E:/NewApps\\R2ObjectExportorApp\\src\\assets\\r2_object_csv_exporter.py",
+  "entry": "",
+  "signature": "",
+  "dependencies": [
+    "pyinstaller==6.14.2",
+    "pyinstaller-hooks-contrib==2025.5",
+    "PyQt5==5.15.11"
+  ],
+  "content_hash": "602f9e0408c49a752507697b46fe96bd7b3cc59622679026d4781bc8c5368ecd",
+  "support_files": [],
+  "created_at": "2026-12-07T15:20:08.996012+00:00"
+}

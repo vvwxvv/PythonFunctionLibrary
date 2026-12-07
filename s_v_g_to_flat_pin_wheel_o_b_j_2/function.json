@@ -1,0 +1,23 @@
+{
+  "name": "s_v_g_to_flat_pin_wheel_o_b_j_2",
+  "title": "SVGToFlatPinWheelOBJApp",
+  "description": "radial_array_obj.py",
+  "keywords": [
+    "array",
+    "obj",
+    "radial",
+    "svgtoflatpinwheelobjapp"
+  ],
+  "source_app": "SVGToFlatPinWheelOBJApp",
+  "source_path": "E:/NewApps\\SVGToFlatPinWheelOBJApp\\src\\assets\\flat_pinwheel_obj.py",
+  "entry": "",
+  "signature": "",
+  "dependencies": [
+    "pyinstaller==6.14.2",
+    "pyinstaller-hooks-contrib==2025.5",
+    "PyQt5==5.15.11"
+  ],
+  "content_hash": "a8d7586f5c69bf08f2add2bc86996183cc6839ffe840ea4dd85fde03fda76343",
+  "support_files": [],
+  "created_at": "2026-12-07T15:20:09.008195+00:00"
+}

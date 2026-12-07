@@ -1,0 +1,27 @@
+{
+  "name": "git_hub_push",
+  "title": "GitHubPush",
+  "description": "main.py — 1-button GitHub Push shell.",
+  "keywords": [
+    "button",
+    "github",
+    "githubpush",
+    "main",
+    "push",
+    "shell"
+  ],
+  "source_app": "GitHubPush",
+  "source_path": "F:/APP_FACTORY_OUTPUT/samples\\GitHubPush\\src\\assets\\GitHubPush_task.py",
+  "entry": "",
+  "signature": "",
+  "dependencies": [
+    "pyinstaller==6.14.2",
+    "pyinstaller-hooks-contrib==2025.5",
+    "PyQt5==5.15.11"
+  ],
+  "content_hash": "20a312356703fc8418b7430f9db9443e5e188a1338131f91ce7d06fc77a32c92",
+  "support_files": [
+    "github_push_engine.py"
+  ],
+  "created_at": "2026-12-07T15:20:09.393004+00:00"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "t_t_c_to_t_t_f",
+  "title": "TTC To TTF",
+  "description": "Converts a TTC font collection file into individual TTF font files.",
+  "keywords": [
+    "collection",
+    "converts",
+    "file",
+    "files",
+    "font",
+    "individual",
+    "into",
+    "ttc",
+    "ttf"
+  ],
+  "source_app": "TTCToTTFApp",
+  "source_path": "E:/APP_PRODUCT_CENTER/PYTHON_APPs\\TTCToTTFApp\\src\\assets\\TTCToTTFApp.py",
+  "entry": "run",
+  "signature": "def run(\n    input_folder: str,\n    output_folder: str,\n    progress_callback: Optional[Callable[[int], None]] = None,\n) -> List[str]:\n    \"\"\"Extract every font from all .ttc collections into standalone .ttf files.\n\n    Recursively searches ``input_folder`` for ``.ttc`` collections and writes\n    each embedded font as its own ``.ttf`` into ``output_folder`` (flat, no\n    subfolders). Existing files are never overwritten; a numeric suffix is\n    appended instead.\n\n    If no ``.ttc`` files are found, an empty list is returned and the\n    ``progress_callback`` is invoked once with ``100`` to signal completion.\n\n    Args:\n        input_folder: Directory to search recursively for ``.ttc`` files.\n        output_folder: Directory where extracted ``.ttf`` files are written.\n            Created if it does not exist.\n        progress_callback: Optional callable receiving an integer percentage\n            (0..100) as work progresses.\n\n    Returns:\n        A list of the ``.ttf`` file paths that were written. Empty if no\n        ``.ttc`` files were found in ``input_folder``.\n\n    Raises:\n        ValueError: If ``input_folder`` is not a string, does not exist, or is\n            not a directory; or if ``output_folder`` is not a string.\n        RuntimeError: If a ``.ttc`` collection cannot be opened, contains no\n            fonts, or a font cannot be saved.\n    \"\"\"\n    if not isinstance(input_folder, str) or not input_folder:\n        raise ValueError(\"input_folder must be a non-empty string path.\")\n    if not isinstance(output_folder, str) or not output_folder:\n        raise ValueError(\"output_folder must be a non-empty string path.\")\n\n    if not os.path.isdir(input_folder)",
+  "dependencies": [
+    "PySide6-Essentials>=6.6",
+    "pyinstaller==6.14.2",
+    "pyinstaller-hooks-contrib==2025.5"
+  ],
+  "content_hash": "5eaa6a66a37fa65c78b4976deb209f9bc38d969f117eed8d7a5854d27ad274ae",
+  "support_files": [],
+  "created_at": "2026-12-07T15:20:08.745190+00:00"
+}

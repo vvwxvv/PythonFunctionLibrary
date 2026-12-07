@@ -1,0 +1,35 @@
+{
+  "name": "prefixe_namer",
+  "title": "PrefixeNamerApp",
+  "description": "Recursively walk through all directories and subdirectories, renaming files to match their immediate parent folder name.",
+  "keywords": [
+    "all",
+    "and",
+    "directories",
+    "files",
+    "folder",
+    "immediate",
+    "match",
+    "name",
+    "parent",
+    "prefixenamerapp",
+    "recursively",
+    "renaming",
+    "subdirectories",
+    "their",
+    "through",
+    "walk"
+  ],
+  "source_app": "PrefixeNamerApp",
+  "source_path": "E:/NewApps\\PrefixeNamerApp\\src\\assets\\rename_files.py",
+  "entry": "",
+  "signature": "",
+  "dependencies": [
+    "pyinstaller==6.14.2",
+    "pyinstaller-hooks-contrib==2025.5",
+    "PyQt5==5.15.11"
+  ],
+  "content_hash": "56277244bd93ba520394f26d40af4907e44b848347349d499fdec74e854c4327",
+  "support_files": [],
+  "created_at": "2026-12-07T15:20:08.961838+00:00"
+}

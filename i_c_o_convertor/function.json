@@ -1,0 +1,32 @@
+{
+  "name": "i_c_o_convertor",
+  "title": "ICOConvertorApp",
+  "description": "Statistics for conversion process.",
+  "keywords": [
+    "conversion",
+    "for",
+    "icoconvertorapp",
+    "process",
+    "statistics"
+  ],
+  "source_app": "ICOConvertorApp",
+  "source_path": "E:/AI_TEST_PLAYGROUND/gh_repos\\ICOConvertorApp\\vvwxvv-ICOConvertorApp-7475ef6\\src\\assets\\convertor.py",
+  "entry": "",
+  "signature": "",
+  "dependencies": [
+    "altgraph==0.17.4",
+    "packaging==25.0",
+    "pefile==2023.2.7",
+    "pillow==11.3.0",
+    "pyinstaller==6.14.2",
+    "pyinstaller-hooks-contrib==2025.5",
+    "PyQt5==5.15.11",
+    "PyQt5-Qt5==5.15.2",
+    "PyQt5_sip==12.17.0",
+    "python-dotenv==1.1.1",
+    "pywin32-ctypes==0.2.3",
+    "setuptools==80.9.0"
+  ],
+  "content_hash": "9db1648ef3194f9e4898136b4fd9cfaa6e4c27f320a9079b9d5dd99a98d57df4",
+  "support_files": []
+}

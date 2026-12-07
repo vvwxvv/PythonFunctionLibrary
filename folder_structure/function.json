@@ -1,0 +1,29 @@
+{
+  "name": "folder_structure",
+  "title": "FolderStructure",
+  "description": "Folder-to-Markdown Structure Generator (Production / Reusable Edition)",
+  "keywords": [
+    "edition",
+    "folder",
+    "folderstructure",
+    "generator",
+    "markdown",
+    "production",
+    "reusable",
+    "structure"
+  ],
+  "source_app": "FolderStructure",
+  "source_path": "F:/APP_FACTORY_OUTPUT/samples\\FolderStructure\\src\\assets\\folder_to_md.py",
+  "entry": "run",
+  "signature": "def run(self) -> TreeResult:\n        \"\"\"Validate input, scan the tree, and write the Markdown file if configured.\"\"\"\n        self._validate_root()\n\n        self.logger.info(f\"Target folder: {self.config.root_dir}\")\n        if self.config.exclude_dirs:\n            self.logger.info(f\"Excluding dirs:  {', '.join(sorted(self.config.exclude_dirs))}\")\n        if self.config.exclude_files:\n            self.logger.info(f\"Excluding files: {', '.join(sorted(self.config.exclude_files))}\")\n        if self.config.max_depth is not None:\n            self.logger.info(f\"Max depth: {self.config.max_depth}\")\n        if self.config.output_file is not None:\n            self.logger.info(f\"Output file: {self.config.output_file}\")\n        self.logger.info(\"-\" * 60)\n        self.logger.info(\"Scanning...\\n\")\n\n        markdown = self.generate()\n\n        self.logger.info(\"-\" * 60)\n        self.logger.info(f\"Scan complete: {self.stats}\")\n\n        output_path = None\n        if self.config.output_file is not None:\n            output_path = self._write_output(markdown)\n\n        return TreeResult(markdown=markdown, stats=self.stats, output_path=output_path)\n\n    def generate(self) -> str:\n        \"\"\"Scan the tree and return the Markdown content as a string (no file I/O).\"\"\"\n        self.stats = TreeStats()\n        lines = self._build_tree(self.config.root_dir, indent=0, depth=0)\n        return \"\\n\".join(lines)\n\n    # -- internals ----------------------------------------------------------- #\n\n    def _validate_root(self) -> None:\n        if not self.config.root_dir.exists()",
+  "dependencies": [
+    "pyinstaller==6.14.2",
+    "pyinstaller-hooks-contrib==2025.5",
+    "PyQt5==5.15.11"
+  ],
+  "content_hash": "e809a59301a95157d4bbf4806b24b0cf19c3ad568ccf9836570080a74a1e7ae3",
+  "support_files": [
+    "FolderStructure_task.py"
+  ],
+  "created_at": "2026-12-07T15:20:09.355836+00:00"
+}

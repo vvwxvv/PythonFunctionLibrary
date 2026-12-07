@@ -1,0 +1,22 @@
+{
+  "name": "o_b_j_to_wirefram_2",
+  "title": "OBJToWireframApp",
+  "description": "obj_to_wireframe.py",
+  "keywords": [
+    "obj",
+    "objtowireframapp",
+    "wireframe"
+  ],
+  "source_app": "OBJToWireframApp",
+  "source_path": "E:/NewApps\\OBJToWireframApp\\src\\assets\\obj_to_wireframe.py",
+  "entry": "",
+  "signature": "",
+  "dependencies": [
+    "pyinstaller==6.14.2",
+    "pyinstaller-hooks-contrib==2025.5",
+    "PyQt5==5.15.11"
+  ],
+  "content_hash": "71f9e6e727867a30bdca5beae172ce81cfd44dfba995fe2bd232f7c1c06b447a",
+  "support_files": [],
+  "created_at": "2026-12-07T15:20:08.893094+00:00"
+}

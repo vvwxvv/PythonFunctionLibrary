@@ -1,0 +1,27 @@
+{
+  "name": "o_b_j_to_wirefram",
+  "title": "OBJ To Wirefram",
+  "description": "Converts an OBJ 3D model into a wireframe-style image.",
+  "keywords": [
+    "converts",
+    "image",
+    "into",
+    "model",
+    "obj",
+    "style",
+    "wirefram",
+    "wireframe"
+  ],
+  "source_app": "OBJToWireframApp",
+  "source_path": "E:/APP_PRODUCT_CENTER/PYTHON_APPs\\OBJToWireframApp\\src\\assets\\OBJToWireframApp.py",
+  "entry": "run",
+  "signature": "def run(\n    obj_path: str,\n    output_path: str,\n    wire_diameter: float = 0.5,\n    sides: int = 8,\n    add_joints: bool = True,\n    overwrite: bool = True,\n    progress_callback: ProgressCallback = None,\n) -> str:\n    \"\"\"Convert an OBJ mesh into a wireframe OBJ of cylinders (and joint spheres).\n\n    Reads vertices and faces from ``obj_path``, builds a solid cylinder for\n    every unique edge and (optionally) a sphere at every vertex, then writes\n    the combined mesh to ``output_path``.\n\n    Args:\n        obj_path: Path to the source OBJ file.\n        output_path: Path where the wireframe OBJ will be written.\n        wire_diameter: Diameter of the wire cylinders and joint spheres.\n        sides: Number of radial segments used for cylinders and spheres.\n        add_joints: If True, place a sphere at every vertex to close gaps.\n        overwrite: If False, raise when ``output_path`` already exists.\n        progress_callback: Optional callable receiving integer progress 0..100.\n\n    Returns:\n        The absolute path of the written output file as a string.\n\n    Raises:\n        ValueError: If inputs are invalid (bad paths, non-positive sizes,\n            empty mesh, or output exists while ``overwrite`` is False).\n        RuntimeError: If the OBJ file cannot be read or the output cannot be\n            written.\n    \"\"\"\n    if not isinstance(obj_path, str) or not obj_path:\n        raise ValueError(\"'obj_path' must be a non-empty string.\")\n    if not isinstance(output_path, str) or not output_path:\n        raise ValueError(\"'output_path' must be a non-empty string.\")\n    if not isinstance(wire_diameter, (int, float)) or wire_diameter <= 0:\n        raise ValueError(\"'wire_diameter' must be a positive number.\")\n    if not isinstance(sides, int) or isinstance(sides, bool) or sides < 3:\n        raise ValueError(\"'sides' must be an integer >= 3.\")\n\n    src = Path(obj_path).resolve()\n    if not src.is_file()",
+  "dependencies": [
+    "PySide6-Essentials>=6.6",
+    "pyinstaller==6.14.2",
+    "pyinstaller-hooks-contrib==2025.5"
+  ],
+  "content_hash": "400bbc2ea4502b55dcd2a4b56af8a2ac163fa8c9aab48d9a8fb996bc8e42abc1",
+  "support_files": [],
+  "created_at": "2026-12-07T15:20:08.677748+00:00"
+}

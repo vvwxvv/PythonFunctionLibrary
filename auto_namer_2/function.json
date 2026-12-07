@@ -1,0 +1,30 @@
+{
+  "name": "auto_namer_2",
+  "title": "AutoNamerApp",
+  "description": "assets/file_renamer.py — core rename logic for the AutoName app.",
+  "keywords": [
+    "app",
+    "assets",
+    "autoname",
+    "autonamerapp",
+    "core",
+    "file",
+    "for",
+    "logic",
+    "rename",
+    "renamer",
+    "the"
+  ],
+  "source_app": "AutoNamerApp",
+  "source_path": "E:/NewApps\\AutoNamerApp\\src\\assets\\file_renamer.py",
+  "entry": "",
+  "signature": "",
+  "dependencies": [
+    "pyinstaller==6.14.2",
+    "pyinstaller-hooks-contrib==2025.5",
+    "PyQt5==5.15.11"
+  ],
+  "content_hash": "c4bff98f588dab0bc247d1c551c6f4d1c97c2f3e01284165c49a01f5aae9f581",
+  "support_files": [],
+  "created_at": "2026-12-07T15:20:08.773635+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "name": "web_capture",
+  "title": "Web Capture",
+  "description": "WebCaptureApp helps you quickly capture web page content and save it as an image.",
+  "keywords": [
+    "and",
+    "capture",
+    "content",
+    "helps",
+    "image",
+    "page",
+    "quickly",
+    "save",
+    "web",
+    "webcaptureapp",
+    "you"
+  ],
+  "source_app": "WebCaptureApp",
+  "source_path": "E:/APP_PRODUCT_CENTER/PYTHON_APPs\\WebCaptureApp\\src\\assets\\WebCaptureApp.py",
+  "entry": "run",
+  "signature": "def run(\n    url: str,\n    output_dir: str,\n    full_page: bool = True,\n    headless: bool = True,\n    width: int = 1920,\n    height: int = 1080,\n    scale: int = 1,\n    dismiss_consent: bool = True,\n    settle: float = 1.2,\n    max_scrolls: int = 80,\n    filename: Optional[str] = None,\n    overwrite: bool = False,\n    progress_callback: Optional[Callable[[int], None]] = None,\n) -> str:\n    \"\"\"Capture a screenshot of a web page as a real visitor would see it.\n\n    Loads the URL in headless Chrome, waits for fonts and images, scrolls the\n    page to trigger lazy-loaded media and scroll-reveal animations, then saves\n    a PNG (full-page by default) to ``output_dir``.\n\n    Intentional side effects: this function launches a real Chrome instance\n    and injects CSS/JS into the loaded page's DOM (killing animations,\n    forcing lazy media to load, revealing scroll-triggered elements, and\n    dismissing consent banners). These mutations are confined to the\n    throwaway browser session created for this call; the driver is always\n    torn down before returning.\n\n    Args:\n        url: The http(s) URL to capture. Must be a non-empty string.\n        output_dir: Directory where the PNG will be written. Created if missing.\n        full_page: Capture the entire scrollable page (True) or just the\n            viewport (False).\n        headless: Run Chrome in new headless mode. Set False to watch the run.\n        width: Viewport width in CSS pixels.\n        height: Viewport height in CSS pixels.\n        scale: Device scale factor (1 = normal, 2 = retina).\n        dismiss_consent: Attempt to click cookie/consent banners before capture.\n        settle: Seconds to wait after scrolling for late content to arrive.\n        max_scrolls: Upper bound on scroll steps (guards infinite-scroll pages).\n        filename: Optional output file name. Defaults to\n            ``{domain}_web_capture.png``.\n        overwrite: Allow replacing an existing file at the target path.\n        progress_callback: Optional callable receiving integer percentages\n            (0..100) as the capture advances.\n\n    Returns:\n        The absolute path to the saved PNG file.\n\n    Raises:\n        ValueError: If ``url`` is empty/not a string, ``output_dir`` is invalid,\n            dimensions are non-positive, the URL has no usable domain and no\n            ``filename`` is given, or the target file exists and ``overwrite``\n            is False.\n        RuntimeError: If Chrome cannot be started, the page cannot be loaded,\n            or the resulting screenshot is empty.\n    \"\"\"\n    if not isinstance(url, str) or not url.strip()",
+  "dependencies": [
+    "PySide6-Essentials>=6.6",
+    "pyinstaller==6.14.2",
+    "pyinstaller-hooks-contrib==2025.5"
+  ],
+  "content_hash": "e46f52a6914dbc2dd4564f4bc5b65411af3ccd4358b95f53d74962335d1174d1",
+  "support_files": [],
+  "created_at": "2026-12-07T15:20:08.767129+00:00"
+}

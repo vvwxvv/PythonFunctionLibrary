@@ -1,0 +1,27 @@
+{
+  "name": "s_v_g_to_radical_o_b_j",
+  "title": "SVG To Radical OBJ",
+  "description": "Converts SVG vector files into OBJ 3D model files.",
+  "keywords": [
+    "converts",
+    "files",
+    "into",
+    "model",
+    "obj",
+    "radical",
+    "svg",
+    "vector"
+  ],
+  "source_app": "SVGToRadicalOBJApp",
+  "source_path": "E:/APP_PRODUCT_CENTER/PYTHON_APPs\\SVGToRadicalOBJApp\\src\\assets\\SVGToRadicalOBJApp.py",
+  "entry": "run",
+  "signature": "def run(input_dir: str, output_dir: Optional[str] = None, count: int = 8,\n        thickness: float = 3.0, pivot: str = \"left\",\n        progress_callback: ProgressCallback = None) -> Dict[str, List[Tuple]]:\n    \"\"\"Convert SVG shape(s) into radial arrays of standing vertical panels.\n\n    Accepts either a single .svg file or a folder. In single-file mode the\n    shape is arrayed `count` times around a vertical axis and written to\n    `output_dir` (treated as the output .obj path). In folder mode every\n    .svg found recursively under `input_dir` is converted into its own\n    .obj under `output_dir`, preserving subfolder structure.\n\n    Args:\n        input_dir: Path to a single .svg file OR a folder containing SVGs.\n        output_dir: Output .obj path (single-file mode) or output folder\n            (folder mode). Defaults to the input location.\n        count: Number of radial copies to place around the axis (>= 1).\n        thickness: Panel thickness in the tangential direction (> 0).\n        pivot: Which edge of the panel sits on the axis: \"left\", \"right\",\n            or \"center\".\n        progress_callback: Optional callable. In single-file mode called as\n            progress_callback(percent). In folder mode called as\n            progress_callback(done, total, filename).\n\n    Returns:\n        A dict with keys \"ok\" and \"failed\". \"ok\" holds tuples of\n        (svg_path, obj_path, n_verts, n_faces); \"failed\" holds tuples of\n        (svg_path, error_message). In single-file mode \"ok\" contains one\n        entry and \"failed\" is empty on success.\n\n    Raises:\n        ValueError: If `input_dir` is empty, `count` < 1, `thickness` <= 0,\n            `pivot` is invalid, or the input path does not exist.\n        RuntimeError: If a required dependency is missing, the output\n            directory is not writable, or a single-file conversion fails.\n    \"\"\"\n    if not isinstance(input_dir, str) or not input_dir.strip()",
+  "dependencies": [
+    "PySide6-Essentials>=6.6",
+    "pyinstaller==6.14.2",
+    "pyinstaller-hooks-contrib==2025.5"
+  ],
+  "content_hash": "edcc9ad2713de540b474d9668286b35cd95d14b91c20e52c06f4e5aa5606ed57",
+  "support_files": [],
+  "created_at": "2026-12-07T15:20:08.742538+00:00"
+}

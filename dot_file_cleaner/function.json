@@ -1,0 +1,20 @@
+{
+  "name": "dot_file_cleaner",
+  "title": "DotFileCleaner",
+  "description": "删除指定目录下所有以点（.）开头的文件（及可选目录）。",
+  "keywords": [
+    "dotfilecleaner"
+  ],
+  "source_app": "DotFileCleaner",
+  "source_path": "E:/NewApps\\DotFileCleaner\\src\\assets\\dot_file_cleaner.py",
+  "entry": "",
+  "signature": "",
+  "dependencies": [
+    "pyinstaller==6.14.2",
+    "pyinstaller-hooks-contrib==2025.5",
+    "PyQt5==5.15.11"
+  ],
+  "content_hash": "7ea7f0d9409f94bd12835827af512979677389cfddf55d8fc430209226510232",
+  "support_files": [],
+  "created_at": "2026-12-07T15:20:08.783435+00:00"
+}

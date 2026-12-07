@@ -1,0 +1,28 @@
+{
+  "name": "gith_hub_backup",
+  "title": "GithHubBackupApp",
+  "description": "env_config.py — Data-driven .env config dialog.",
+  "keywords": [
+    "config",
+    "data",
+    "dialog",
+    "driven",
+    "env",
+    "githhubbackupapp"
+  ],
+  "source_app": "GithHubBackupApp",
+  "source_path": "E:/AI_TEST_PLAYGROUND/gh_repos\\GithHubBackupApp\\vvwxvv-GithHubBackupApp-9b7415e\\src\\assets\\env_config.py",
+  "entry": "",
+  "signature": "",
+  "dependencies": [
+    "PyQt5>=5.15",
+    "python-dotenv>=1.0",
+    "pyinstaller>=6.0",
+    "Pillow>=10.0",
+    "requests>=2.28"
+  ],
+  "content_hash": "c8d2fa16bfac280d13a87076c008aefc60908abaa9dbea1cf8ae4e34d54f1b5b",
+  "support_files": [
+    "github_backup.py"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "s_v_g_to_profile_o_b_j",
+  "title": "SVG To Profile OBJ",
+  "description": "Converts SVG vector graphics into extrudable profile OBJ 3D models.",
+  "keywords": [
+    "converts",
+    "extrudable",
+    "graphics",
+    "into",
+    "models",
+    "obj",
+    "profile",
+    "svg",
+    "vector"
+  ],
+  "source_app": "SVGToProfileOBJApp",
+  "source_path": "E:/APP_PRODUCT_CENTER/PYTHON_APPs\\SVGToProfileOBJApp\\src\\assets\\SVGToProfileOBJApp.py",
+  "entry": "run",
+  "signature": "def run(\n    profile_svg: str,\n    output_path: str,\n    axis: AxisSpec = \"auto\",\n    height_samples: int = 200,\n    segments: int = 64,\n    curve_steps: int = 24,\n    close_caps: bool = True,\n    overwrite: bool = False,\n    progress_callback: Optional[Callable[[int], None]] = None,\n) -> Tuple[int, int]:\n    \"\"\"Revolve an SVG profile into a watertight OBJ surface of revolution.\n\n    Args:\n        profile_svg: Path to the input SVG (half-profile or full silhouette).\n        output_path: Destination path for the generated OBJ file.\n        axis: Rotation axis selector. One of \"auto\", \"center\", \"left\", \"right\",\n            or an explicit float x-coordinate in SVG units.\n        height_samples: Number of vertical scanline samples along the profile.\n        segments: Number of ring segments around the axis (roundness).\n        curve_steps: Flattening steps per SVG bezier/arc segment.\n        close_caps: Whether to close flat top/bottom rings with cap fans.\n        overwrite: If False, raise when the output file already exists.\n        progress_callback: Optional callback receiving integer 0..100 progress.\n\n    Returns:\n        A tuple ``(vertex_count, face_count)`` describing the written mesh.\n\n    Raises:\n        ValueError: If inputs are invalid, the SVG has no fillable shapes, or\n            the profile has zero radius everywhere.\n        RuntimeError: If required dependencies are missing or the SVG cannot\n            be parsed.\n        FileExistsError: If ``output_path`` exists and ``overwrite`` is False.\n    \"\"\"\n    if not isinstance(profile_svg, (str, Path))",
+  "dependencies": [
+    "PySide6-Essentials>=6.6",
+    "pyinstaller==6.14.2",
+    "pyinstaller-hooks-contrib==2025.5"
+  ],
+  "content_hash": "1df306259fc567af894c299b958419b46a6640e7e52324df44e67d9702ed4b4f",
+  "support_files": [],
+  "created_at": "2026-12-07T15:20:08.722874+00:00"
+}

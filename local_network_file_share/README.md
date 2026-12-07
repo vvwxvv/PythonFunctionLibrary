@@ -1,0 +1,36 @@
+# LocalNetworkFileShareApp
+
+LocalNetworkFileShareApp
+
+## Source
+
+- Repo: https://github.com/vvwxvv/LocalNetworkFileShareApp
+- Module: udp_discovery.py
+- Support modules: debug_check.py, download_tracker.py, file_manager.py, http_server.py, node.py, run_ifcheck.py, ws_notify.py
+
+## Dependencies
+
+- blinker==1.9.0
+- certifi==2026.5.20
+- charset-normalizer==3.4.7
+- click==8.4.1
+- colorama==0.4.6
+- Flask==3.1.3
+- idna==3.16
+- ifaddr==0.2.0
+- itsdangerous==2.2.0
+- Jinja2==3.1.6
+- MarkupSafe==3.0.3
+- pillow==12.2.0
+- qrcode==8.2
+- requests==2.34.2
+- urllib3==2.7.0
+- waitress==3.0.2
+- watchdog==6.0.0
+- websockets==16.0
+- Werkzeug==3.1.8
+- zeroconf==0.149.16
+
+## Entry
+
+def run(self)

@@ -1,0 +1,39 @@
+{
+  "name": "app_requirement_generator",
+  "title": "App Requirement Generator",
+  "description": "Scans your Python project's imports and automatically generates a requirements.txt file with resolved package versions.",
+  "keywords": [
+    "and",
+    "app",
+    "automatically",
+    "file",
+    "generates",
+    "generator",
+    "imports",
+    "package",
+    "project",
+    "python",
+    "requirement",
+    "requirements",
+    "resolved",
+    "scans",
+    "txt",
+    "versions",
+    "with",
+    "your"
+  ],
+  "source_app": "AppRequirementGeneratorApp",
+  "source_path": "E:/APP_PRODUCT_CENTER/PYTHON_APPs\\AppRequirementGeneratorApp\\src\\assets\\AppRequirementGeneratorApp.py",
+  "entry": "run",
+  "signature": "def run(\n    root: str,\n    dry_run: bool = False,\n    overwrite: bool = True,\n    progress_callback: Optional[Callable[[int], None]] = None,\n) -> str:\n    \"\"\"Scan a folder of Python apps and write pinned requirements.txt into each.\n\n    Args:\n        root: Root directory to scan for app folders (folders containing main.py).\n        dry_run: If True, compute results but do not write any files.\n        overwrite: If False, skip app folders that already contain requirements.txt.\n        progress_callback: Optional callback receiving integer progress 0..100.\n\n    Returns:\n        A human-readable summary string with counts of scanned/written/skipped folders.\n\n    Raises:\n        ValueError: If root does not exist or is not a directory.\n        RuntimeError: If importlib.metadata is unavailable.\n    \"\"\"\n    root_path = Path(root).resolve()\n    if not root_path.exists()",
+  "dependencies": [
+    "PySide6-Essentials>=6.6",
+    "pyinstaller==6.14.2",
+    "pyinstaller-hooks-contrib==2025.5"
+  ],
+  "content_hash": "7bb4e58de11c231999f6b6aa39f3d39118bd09848266ddde5497373e0c24c6b2",
+  "support_files": [
+    "engine.py"
+  ],
+  "created_at": "2026-12-07T15:20:08.623328+00:00"
+}

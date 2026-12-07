@@ -1,0 +1,39 @@
+{
+  "name": "git_hub_update",
+  "title": "GitHubUpdateApp",
+  "description": "GitHub Push Engine (production-hardened) ───────────────────────────────────────── Core logic for initializing/reusing a local git repo, creating a GitHub repo (via API), and pushing a project folder to it.",
+  "keywords": [
+    "and",
+    "api",
+    "core",
+    "creating",
+    "engine",
+    "folder",
+    "for",
+    "git",
+    "github",
+    "githubupdateapp",
+    "hardened",
+    "initializing",
+    "local",
+    "logic",
+    "production",
+    "project",
+    "push",
+    "pushing",
+    "repo",
+    "reusing",
+    "via"
+  ],
+  "source_app": "GitHubUpdateApp",
+  "source_path": "E:/AI_TEST_PLAYGROUND/gh_repos\\GitHubUpdateApp\\vvwxvv-GitHubUpdateApp-a3f84f0\\src\\assets\\github_update.py",
+  "entry": "",
+  "signature": "",
+  "dependencies": [
+    "pyinstaller==6.14.2",
+    "pyinstaller-hooks-contrib==2025.5",
+    "PyQt5==5.15.11"
+  ],
+  "content_hash": "73e18eeb749e2ad44cc1849c6ea8c8613ea82f45f522dd7c4d3a5aeb524192c6",
+  "support_files": []
+}

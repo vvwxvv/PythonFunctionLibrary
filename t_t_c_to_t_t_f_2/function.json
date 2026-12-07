@@ -1,0 +1,28 @@
+{
+  "name": "t_t_c_to_t_t_f_2",
+  "title": "TTCToTTFApp",
+  "description": "assets/ttc_to_ttf.py — core conversion logic for TTC to TTF Converter.",
+  "keywords": [
+    "assets",
+    "conversion",
+    "converter",
+    "core",
+    "for",
+    "logic",
+    "ttc",
+    "ttctottfapp",
+    "ttf"
+  ],
+  "source_app": "TTCToTTFApp",
+  "source_path": "E:/NewApps\\TTCToTTFApp\\src\\assets\\ttc_to_ttf.py",
+  "entry": "",
+  "signature": "",
+  "dependencies": [
+    "pyinstaller==6.14.2",
+    "pyinstaller-hooks-contrib==2025.5",
+    "PyQt5==5.15.11"
+  ],
+  "content_hash": "dc3b7cf1279d1839531464a7241b53c576a5305db5ff9bf682897fa8486aeb37",
+  "support_files": [],
+  "created_at": "2026-12-07T15:20:09.091042+00:00"
+}

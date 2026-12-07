@@ -1,0 +1,25 @@
+{
+  "name": "p_d_f_img_extractor",
+  "title": "PDFImgExtractorApp",
+  "description": "Supported image formats.",
+  "keywords": [
+    "formats",
+    "image",
+    "pdfimgextractorapp",
+    "supported"
+  ],
+  "source_app": "PDFImgExtractorApp",
+  "source_path": "E:/NewApps\\PDFImgExtractorApp\\src\\assets\\pdf_image_extractor.py",
+  "entry": "main",
+  "signature": "def main()",
+  "dependencies": [
+    "pyinstaller==6.14.2",
+    "pyinstaller-hooks-contrib==2025.5",
+    "PyQt5==5.15.11"
+  ],
+  "content_hash": "9e8dff7365da255713f7476017079ee145348c98437d6ae19a584be82a037a99",
+  "support_files": [
+    "crop_image_remove_white.py"
+  ],
+  "created_at": "2026-12-07T15:20:08.914757+00:00"
+}

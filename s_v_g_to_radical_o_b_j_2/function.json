@@ -1,0 +1,23 @@
+{
+  "name": "s_v_g_to_radical_o_b_j_2",
+  "title": "SVGToRadicalOBJApp",
+  "description": "radial_array_obj.py",
+  "keywords": [
+    "array",
+    "obj",
+    "radial",
+    "svgtoradicalobjapp"
+  ],
+  "source_app": "SVGToRadicalOBJApp",
+  "source_path": "E:/NewApps\\SVGToRadicalOBJApp\\src\\assets\\radial_array_obj.py",
+  "entry": "",
+  "signature": "",
+  "dependencies": [
+    "pyinstaller==6.14.2",
+    "pyinstaller-hooks-contrib==2025.5",
+    "PyQt5==5.15.11"
+  ],
+  "content_hash": "f8b530a2f2350bdfac38810db40c87eefdd3c098bc9e8b24dce2ec799b048f38",
+  "support_files": [],
+  "created_at": "2026-12-07T15:20:09.018089+00:00"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "ico_to_icns",
+  "title": "Ico To Icns",
+  "description": "Converts ICO icon files into the ICNS format used by macOS.",
+  "keywords": [
+    "converts",
+    "files",
+    "format",
+    "icns",
+    "ico",
+    "icon",
+    "into",
+    "macos",
+    "the",
+    "used"
+  ],
+  "source_app": "IcoToIcnsApp",
+  "source_path": "E:/APP_PRODUCT_CENTER/PYTHON_APPs\\IcoToIcnsApp\\src\\assets\\IcoToIcnsApp.py",
+  "entry": "run",
+  "signature": "def run(\n    folder_path: str,\n    progress_callback: Optional[Callable[[int], None]] = None,\n) -> List[str]:\n    \"\"\"Convert every .ico file under a folder (recursively) to .icns.\n\n    Existing .icns files are skipped (overwrite protection). Original .ico\n    files are preserved. Each result line is prefixed with [OK], [SKIP], or\n    [FAIL] and contains the path relative to ``folder_path``.\n\n    Args:\n        folder_path: Directory to scan recursively for .ico files.\n        progress_callback: Optional callable receiving an integer 0..100\n            progress percentage as conversion proceeds.\n\n    Returns:\n        A list of per-file status strings, one per discovered .ico file.\n\n    Raises:\n        ValueError: If ``folder_path`` is not a string, does not exist, or is\n            not a directory, or if no .ico files are found.\n        RuntimeError: If the icnsutil dependency is missing or a conversion\n            fails unexpectedly.\n    \"\"\"\n    if not isinstance(folder_path, str)",
+  "dependencies": [
+    "PySide6-Essentials>=6.6",
+    "pyinstaller==6.14.2",
+    "pyinstaller-hooks-contrib==2025.5"
+  ],
+  "content_hash": "b6fb6bd47c6bdcc7c3d2c63706bfb4f0ec620871c91bd735f680058f3ae9a7c2",
+  "support_files": [],
+  "created_at": "2026-12-07T15:20:08.659095+00:00"
+}

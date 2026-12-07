@@ -1,0 +1,30 @@
+{
+  "name": "word_counter",
+  "title": "Word Counter",
+  "description": "Counts the words, characters, and lines of the text you enter.",
+  "keywords": [
+    "and",
+    "characters",
+    "counter",
+    "counts",
+    "enter",
+    "lines",
+    "text",
+    "the",
+    "word",
+    "words",
+    "you"
+  ],
+  "source_app": "WordCounterApp",
+  "source_path": "E:/APP_PRODUCT_CENTER/PYTHON_APPs\\WordCounterApp\\src\\assets\\WordCounterApp.py",
+  "entry": "run",
+  "signature": "def run(input_dir: str, output_dir: str = \"\", mark: str = \"\",\n        progress_callback: Optional[Callable[[int], None]] = None) -> str:\n    \"\"\"Split every dream-journal .docx under a folder into wide CSV files.\n\n    Scans ``input_dir`` and all its sub-folders for ``.docx`` journals and\n    exports each one to its own CSV (one row per dated entry, columns\n    ``date``, ``paragraph[0..n]``, ``mark``, ``createdAt``). The source\n    documents are never modified.\n\n    Args:\n        input_dir: Folder to scan recursively for ``.docx`` journals.\n        output_dir: Folder to write CSVs into. Empty means write each CSV\n            next to its source document.\n        mark: Free-text tag appended to every row and to the file name.\n        progress_callback: Optional callable receiving an integer 0..100\n            progress percentage as files are processed.\n\n    Returns:\n        A human-readable summary string, e.g.\n        ``\"Exported 3 of 4 file(s); 1 skipped.\"``.\n\n    Raises:\n        ValueError: If ``input_dir`` is not a string, is empty, or is not an\n            existing directory.\n        RuntimeError: If no ``.docx`` files are found, if ``python-docx`` is\n            missing, or if every discovered file fails to parse or write.\n    \"\"\"\n    if not isinstance(input_dir, str) or not input_dir.strip()",
+  "dependencies": [
+    "PySide6-Essentials>=6.6",
+    "pyinstaller==6.14.2",
+    "pyinstaller-hooks-contrib==2025.5"
+  ],
+  "content_hash": "3dbd3e91e47264eded8e9f53beed880146a9dc3e17510d0e4185cb134ce1e09d",
+  "support_files": [],
+  "created_at": "2026-12-07T15:20:08.773635+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "name": "s_v_g_to_flat_pin_wheel_o_b_j",
+  "title": "SVG To Flat Pin Wheel OBJ",
+  "description": "Converts an SVG file into a flat pinwheel-style OBJ 3D model.",
+  "keywords": [
+    "converts",
+    "file",
+    "flat",
+    "into",
+    "model",
+    "obj",
+    "pin",
+    "pinwheel",
+    "style",
+    "svg",
+    "wheel"
+  ],
+  "source_app": "SVGToFlatPinWheelOBJApp",
+  "source_path": "E:/APP_PRODUCT_CENTER/PYTHON_APPs\\SVGToFlatPinWheelOBJApp\\src\\assets\\SVGToFlatPinWheelOBJApp.py",
+  "entry": "run",
+  "signature": "def run(\n    svg_path: str,\n    output_path: str,\n    count: int = 8,\n    thickness: float = 4.0,\n    radius_offset: float = 0.0,\n    pivot: str = \"left\",\n    curve_steps: int = 24,\n    overwrite: bool = True,\n    progress_callback: Optional[Callable[[int], None]] = None,\n) -> Tuple[int, int]:\n    \"\"\"Array one flat SVG blade shape radially into a single OBJ mesh.\n\n    Parses the SVG into a filled silhouette, extrudes it by ``thickness``,\n    then duplicates and rotates it ``count`` times around the vertical Z\n    axis, writing the combined mesh to ``output_path``.\n\n    Args:\n        svg_path: Path to the input SVG blade shape.\n        output_path: Path to the output OBJ file to write.\n        count: Number of blades in the radial array (must be >= 1).\n        thickness: Extrusion depth of each blade along Z (must be > 0).\n        radius_offset: Outward shift of each blade from the center axis.\n        pivot: Which blade edge sits at the axis: \"left\", \"right\", or \"center\".\n        curve_steps: Number of segments used to flatten curved SVG paths.\n        overwrite: If False, raise when ``output_path`` already exists.\n        progress_callback: Optional callable receiving integer percent 0..100.\n\n    Returns:\n        A tuple ``(vertex_count, face_count)`` of the written mesh.\n\n    Raises:\n        ValueError: If inputs are invalid (missing file, bad count/thickness,\n            unknown pivot, or no fillable geometry in the SVG).\n        RuntimeError: If a required dependency is missing or the output file\n            exists while ``overwrite`` is False.\n    \"\"\"\n    if not isinstance(svg_path, str) or not svg_path:\n        raise ValueError(\"svg_path must be a non-empty string.\")\n    if not isinstance(output_path, str) or not output_path:\n        raise ValueError(\"output_path must be a non-empty string.\")\n\n    src = Path(svg_path)\n    if not src.is_file()",
+  "dependencies": [
+    "PySide6-Essentials>=6.6",
+    "pyinstaller==6.14.2",
+    "pyinstaller-hooks-contrib==2025.5"
+  ],
+  "content_hash": "145c6262ff19ce58c233a5b60dd719964aa02a661848f883e764fd0468ac5a8e",
+  "support_files": [],
+  "created_at": "2026-12-07T15:20:08.716655+00:00"
+}

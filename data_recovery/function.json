@@ -1,0 +1,32 @@
+{
+  "name": "data_recovery",
+  "title": "Data Recovery",
+  "description": "Recovers deleted files by scanning raw bytes for file signatures (magic numbers).",
+  "keywords": [
+    "bytes",
+    "data",
+    "deleted",
+    "file",
+    "files",
+    "for",
+    "magic",
+    "numbers",
+    "raw",
+    "recovers",
+    "recovery",
+    "scanning",
+    "signatures"
+  ],
+  "source_app": "DataRecoveryApp",
+  "source_path": "E:/APP_PRODUCT_CENTER/PYTHON_APPs\\DataRecoveryApp\\src\\assets\\DataRecoveryApp.py",
+  "entry": "run",
+  "signature": "def run(\n    source_path: str,\n    output_dir: str,\n    file_types: Optional[list] = None,\n    offset_start: int = 0,\n    offset_end: Optional[int] = None,\n    chunk_size: int = 4 * 1024 * 1024,\n    max_file_size: int = 512 * 1024 * 1024,\n    validate: bool = True,\n    progress_callback: Optional[Callable] = None,\n) -> str:\n    \"\"\"Carve recoverable files from a raw disk image by scanning for magic-number signatures.\n\n    Args:\n        source_path: Path to a disk image or block device to scan.\n        output_dir: Destination folder for recovered files; created if missing.\n        file_types: Subset of supported types; None means all supported types.\n        offset_start: Byte offset to begin scanning (inclusive).\n        offset_end: Byte offset to stop scanning (exclusive); None means end of source.\n        chunk_size: Read window size in bytes; must be at least 64 KiB.\n        max_file_size: Hard cap on any single carved file in bytes.\n        validate: Whether to run format-specific validation on each carve.\n        progress_callback: Optional callable receiving an integer percent (0..100).\n\n    Returns:\n        A human-readable summary string describing the recovery result.\n\n    Raises:\n        ValueError: If inputs are invalid (missing source, bad offsets, unknown types,\n            empty source, or output path is not a directory).\n        RuntimeError: If the source cannot be opened or read, or output cannot be created.\n    \"\"\"\n    if not os.path.exists(source_path)",
+  "dependencies": [
+    "PySide6-Essentials>=6.6",
+    "pyinstaller==6.14.2",
+    "pyinstaller-hooks-contrib==2025.5"
+  ],
+  "content_hash": "d549a3c9857e7b5060c4fa55d91e8d8369927efa66cadfc856d117768ef0f251",
+  "support_files": [],
+  "created_at": "2026-12-07T15:20:08.639347+00:00"
+}

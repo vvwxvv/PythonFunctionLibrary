@@ -1,0 +1,29 @@
+{
+  "name": "recover",
+  "title": "Recover APP",
+  "description": "Restore deleted files from the Windows Recycle Bin.",
+  "keywords": [
+    "app",
+    "bin",
+    "deleted",
+    "files",
+    "from",
+    "recover",
+    "recycle",
+    "restore",
+    "the",
+    "windows"
+  ],
+  "source_app": "RecoverAPP",
+  "source_path": "E:/APP_PRODUCT_CENTER/PYTHON_APPs\\RecoverAPP\\src\\assets\\RecoverAPP.py",
+  "entry": "run",
+  "signature": "def run(\n    action: str,\n    name_filter: Optional[str] = None,\n    path_filter: Optional[str] = None,\n    preview: bool = False,\n    dry_run: bool = False,\n    progress_callback: Optional[Callable[[int], None]] = None,\n) -> str:\n    \"\"\"List or restore items from the Windows Recycle Bin via Shell COM.\n\n    Args:\n        action: Either \"list\" or \"restore\".\n        name_filter: Optional case-insensitive substring match on item name.\n        path_filter: Optional case-insensitive substring match on original path.\n        preview: If True, never mutate; report what would be restored.\n        dry_run: If True, restore is simulated without invoking the verb.\n        progress_callback: Optional callback receiving 0..100 progress.\n\n    Returns:\n        A human-readable summary string (listing or restore report).\n\n    Raises:\n        ValueError: If action is invalid or restore is requested without filters.\n        RuntimeError: If COM/pywin32 is unavailable or the Recycle Bin is inaccessible.\n    \"\"\"\n    if action not in (\"list\", \"restore\")",
+  "dependencies": [
+    "PySide6-Essentials>=6.6",
+    "pyinstaller==6.14.2",
+    "pyinstaller-hooks-contrib==2025.5"
+  ],
+  "content_hash": "7ea1cc1826423eff3ec6ebee983ae2cb4ac1086a1e3079364827c5f85e7be3fb",
+  "support_files": [],
+  "created_at": "2026-12-07T15:20:08.682291+00:00"
+}

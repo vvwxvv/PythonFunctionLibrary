@@ -1,0 +1,27 @@
+{
+  "name": "x_l_s_x_to_c_s_v",
+  "title": "XLSX To CSV",
+  "description": "Converts XLSX spreadsheet files into CSV format quickly.",
+  "keywords": [
+    "converts",
+    "csv",
+    "files",
+    "format",
+    "into",
+    "quickly",
+    "spreadsheet",
+    "xlsx"
+  ],
+  "source_app": "XLSXToCSVApp",
+  "source_path": "E:/APP_PRODUCT_CENTER/PYTHON_APPs\\XLSXToCSVApp\\src\\assets\\XLSXToCSVApp.py",
+  "entry": "run",
+  "signature": "def run(\n    input_path: str,\n    output_path: Optional[str] = None,\n    output_dir: Optional[str] = None,\n    prefix: str = \"\",\n    encoding: str = \"utf-8-sig\",\n    overwrite: bool = False,\n    progress_callback: ProgressCallback = None,\n) -> List[Tuple[str, int, int]]:\n    \"\"\"Convert Excel file(s) to CSV, handling a single file or a whole folder.\n\n    If ``input_path`` is a file, it is converted directly (multi-sheet\n    workbooks produce one CSV per sheet). If it is a folder, every\n    ``.xlsx`` / ``.xls`` file inside it is converted.\n\n    Args:\n        input_path: Path to an Excel file or a folder containing Excel files.\n        output_path: Target CSV path for single-file mode. Defaults to the\n            input file's name with a ``.csv`` suffix.\n        output_dir: Destination folder for folder mode. Defaults to the\n            source folder.\n        prefix: Optional filename prefix applied to every output CSV in\n            folder mode.\n        encoding: CSV encoding; ``utf-8-sig`` is Excel-safe by default.\n        overwrite: When ``False``, refuse to overwrite existing CSV files.\n        progress_callback: Optional callable receiving an integer 0..100\n            progress percentage.\n\n    Returns:\n        List of (output_path, rows, cols) tuples for every written CSV.\n\n    Raises:\n        ValueError: If ``input_path`` is missing, the wrong type, not an\n            Excel file, or an output file exists while ``overwrite`` is\n            ``False``.\n        RuntimeError: If pandas cannot read a workbook or write a CSV.\n    \"\"\"\n    if not isinstance(input_path, str) or not input_path.strip()",
+  "dependencies": [
+    "PySide6-Essentials>=6.6",
+    "pyinstaller==6.14.2",
+    "pyinstaller-hooks-contrib==2025.5"
+  ],
+  "content_hash": "d57c7837ee9954eb9ae11d1689e48f949c8887ecabba7f92f6f0a3d0d0324f67",
+  "support_files": [],
+  "created_at": "2026-12-07T15:20:08.773635+00:00"
+}

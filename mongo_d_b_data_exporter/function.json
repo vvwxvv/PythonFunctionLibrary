@@ -1,0 +1,30 @@
+{
+  "name": "mongo_d_b_data_exporter",
+  "title": "Mongo DB Data Exporter",
+  "description": "Exports data from a MongoDB database to a file for backup or analysis.",
+  "keywords": [
+    "analysis",
+    "backup",
+    "data",
+    "database",
+    "exporter",
+    "exports",
+    "file",
+    "for",
+    "from",
+    "mongo",
+    "mongodb"
+  ],
+  "source_app": "MongoDBDataExporterApp",
+  "source_path": "E:/APP_PRODUCT_CENTER/PYTHON_APPs\\MongoDBDataExporterApp\\src\\assets\\MongoDBDataExporterApp.py",
+  "entry": "run",
+  "signature": "def run(\n    database_name: str,\n    output_folder: str,\n    progress_callback: ProgressCallback = None,\n) -> Dict[str, Any]:\n    \"\"\"Export every collection in a MongoDB database to JSON and CSV.\n\n    Creates a new timestamped run folder under ``output_folder`` containing\n    ``csv/<collection>.csv`` and ``json/<collection>.json`` for each\n    collection in ``database_name``. The MongoDB connection string is read\n    from the ``MONGO_URI`` environment variable (via ``.env``).\n\n    Args:\n        database_name: Name of the MongoDB database to export.\n        output_folder: Existing directory where the run folder is created.\n        progress_callback: Optional callable receiving an integer 0..100\n            progress percentage as the export advances.\n\n    Returns:\n        A summary dict with keys ``database``, ``run_folder``, ``csv_folder``,\n        ``json_folder``, and ``collections`` (mapping each collection name to\n        ``{\"json\": path, \"csv\": path, \"doc_count\": n}``). If the database has\n        no collections, the folder fields are ``None`` and ``collections`` is\n        empty.\n\n    Raises:\n        ValueError: If ``database_name`` or ``output_folder`` is missing or\n            invalid, or if ``output_folder`` does not exist.\n        RuntimeError: If ``MONGO_URI`` is not configured, the connection\n            fails, or a MongoDB operation errors.\n    \"\"\"\n    if not database_name or not isinstance(database_name, str)",
+  "dependencies": [
+    "PySide6-Essentials>=6.6",
+    "pyinstaller==6.14.2",
+    "pyinstaller-hooks-contrib==2025.5"
+  ],
+  "content_hash": "f7ea7173122918d72cdeb101785765ec0d80f2b7d61e59406c52cf3de3dbe209",
+  "support_files": [],
+  "created_at": "2026-12-07T15:20:08.671071+00:00"
+}

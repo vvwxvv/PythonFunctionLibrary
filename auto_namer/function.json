@@ -1,0 +1,31 @@
+{
+  "name": "auto_namer",
+  "title": "Auto Namer",
+  "description": "AutoNamerApp automatically generates and applies consistent names to your files in bulk.",
+  "keywords": [
+    "and",
+    "applies",
+    "auto",
+    "automatically",
+    "autonamerapp",
+    "bulk",
+    "consistent",
+    "files",
+    "generates",
+    "namer",
+    "names",
+    "your"
+  ],
+  "source_app": "AutoNamerApp",
+  "source_path": "E:/APP_PRODUCT_CENTER/PYTHON_APPs\\AutoNamerApp\\src\\assets\\AutoNamerApp.py",
+  "entry": "run",
+  "signature": "def run(root_dir: str, recursive: bool = True, skip_hidden: bool = True,\n        pad: int = 2, start_index: int = 1,\n        progress_callback: Optional[Callable[[int], None]] = None) -> int:\n    \"\"\"Rename every file under each folder in `root_dir` to\n    \"<folder.name>_<sequence>\", preserving extensions.\n\n    Args:\n        root_dir: Root directory to scan. Must be an existing directory.\n        recursive: If True, process every subfolder; otherwise only root.\n        skip_hidden: If True, ignore dot-files and dot-directories.\n        pad: Zero-padding width for the sequence number (>= 1).\n        start_index: First sequence number to assign (>= 0).\n        progress_callback: Optional callable receiving an int 0..100.\n\n    Returns:\n        Total number of files successfully renamed.\n\n    Raises:\n        ValueError: If `root_dir` is not a valid directory, if `pad`\n            or `start_index` are out of range, or if `progress_callback`\n            is provided but not callable.\n        RuntimeError: If no files could be renamed while errors occurred\n            in every processed folder.\n    \"\"\"\n    if not isinstance(root_dir, str) or not root_dir.strip()",
+  "dependencies": [
+    "PySide6-Essentials>=6.6",
+    "pyinstaller==6.14.2",
+    "pyinstaller-hooks-contrib==2025.5"
+  ],
+  "content_hash": "76d86dce9591bf3b9fa45e765df9d17587c2b891ddf92107c87980ab94ab01c4",
+  "support_files": [],
+  "created_at": "2026-12-07T15:20:08.639347+00:00"
+}
